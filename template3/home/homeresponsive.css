@@ -1,0 +1,96 @@
+/* 320px - 480px	Kiçik mobil telefonlar
+481px - 767px	Böyük mobil telefonlar
+768px - 1024px	Tablet cihazlar
+1025px - 1280px	Kiçik ekranlı laptoplar
+1281px+	Böyük ekranlı masaüstü cihazlar */
+
+@media only screen and (max-width:1026px) {
+    .header-section {
+        display: none;
+    }
+    .business-section {
+        display: none;
+    }
+}
+
+@media only screen and (max-width:768px) {
+    .features {
+        gap: 30px;
+    }
+    .fleft-cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .fleft-heading {
+        width: 380px;
+    }
+    .features-right {
+        height: 1010px;
+    }
+    .fright-img {
+        width: 222px;
+        height: 300px;
+    }
+    .fright-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .features-right {
+        width: 270px;
+    }
+    .right-content {
+        width: 222px;
+    }
+}
+
+@media only screen and (max-width:481px) {
+    .features {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .fleft-heading {
+        width: 451px;
+    }
+    .fright-img {
+        width: 403px;
+        height: 300px;
+    }
+    .fright-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .features-right {
+        width: 451px;
+        height: 742px;
+    }
+    .right-content {
+        width: 403px;
+    }
+}
+
+@media only screen and (max-width:320px) {
+    .fleft-heading {
+        width: 290px;
+    }
+    .features-left {
+        padding: 0px 10px;
+    }
+    .fright-img {
+        width: 242px;
+        height: 300px;
+    }
+    .fright-img img {
+        width: 242px;
+        height: 300px;
+        margin-bottom: 20px;
+        object-fit: cover;
+    }
+    .features-right {
+        margin: 0 auto;
+        width: 290px;
+        height: 1010px;
+    }
+    .right-content {
+        width: 242px;
+    }
+}

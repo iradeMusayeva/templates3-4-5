@@ -1,0 +1,546 @@
+    @media only screen and (max-width:1026px) {
+        .header-section {
+            display: none;
+        }
+        /* work */
+        .work-img-cards {
+            gap: 25px;
+        }
+        .work-img-card {
+            height: 311px;
+            width: 311px;
+        }
+        /* work */
+        /* strategy */
+        .strategy {
+            gap: 50px;
+        }
+        /* strategy */
+        /* testimonials */
+        .testimonials-text p {
+            padding: 0px 100px;
+        }
+        /* testimonials */
+        /* blog */
+        .bcard-img {
+            width: 290px;
+            height: 290px;
+        }
+        /* blog */
+        /* footer */
+        .btn-3 {
+            right: 45px;
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:992px) {
+        /* work */
+        .work-img-cards {
+            gap: 23px;
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .work-heading p {
+            font-size: 20px;
+            padding: 0px 100px;
+        }
+        .work-img-cards {
+            gap: 25px;
+        }
+        .work-img-card {
+            height: 300px;
+            width: 300px;
+        }
+        /* work */
+        /* strategy */
+        .sleft-img {
+            width: 357px;
+            height: 345px;
+        }
+        /* strategy */
+        /* about us */
+        .aboutUs-right {
+            width: 370px;
+            height: 357px;
+        }
+        /* about us */
+        /* footer */
+        .btn-3 {
+            top: 44px;
+            right: 43px;
+        }
+        .follow-icons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:768px) {
+        /* product */
+        .product-cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        /* product */
+        /* wordpress */
+        .wordpress h1 {
+            font-size: 32px;
+        }
+        /* wordpress */
+        /* work */
+        .work-heading p {
+            font-size: 20px;
+            padding: 0px 165px;
+            line-height: 35px;
+        }
+        .work-img-cards {
+            gap: 23px;
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .work-img-card {
+            height: 350px;
+            width: 350px;
+        }
+        /* work */
+        /* strategy */
+        .sleft-img {
+            width: 660px;
+            height: 637px;
+        }
+        .strategy {
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .strategy-right {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 45px;
+        }
+        /* strategy */
+        /* testimonials */
+        .testimonials-text h2 {
+            font-size: 40px;
+        }
+        .testimonials-text p {
+            padding: 0px 0px;
+        }
+        /* testimonials */
+        /* service */
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        /* service*/
+        /* about Us */
+        .about-left-cards {
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .aboutUs-right {
+            width: 270px;
+            height: 260px;
+        }
+        /* about Us */
+        /* team */
+        .team-cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .tcard-img {
+            width: 165px;
+            height: 165px;
+        }
+        /* team */
+        /* blog */
+        .blog-cards {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+        .bcard-img {
+            width: 330px;
+            height: 330px;
+        }
+        /* blog */
+        /* contact */
+        .contact-left {
+            width: 390px;
+        }
+        /* conatact*/
+        /* footer */
+        .footer-cards {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:551px) {
+        /* header-top */
+        .header-top-contact {
+            flex-direction: column;
+            gap: 15px;
+        }
+        /* header-top */
+        /* work */
+        .work-heading h2 {
+            font-size: 40px;
+        }
+        .work-heading p {
+            font-size: 20px;
+            padding: 0px 0px;
+            /* line-height: 35px; */
+        }
+        .work-img-cards {
+            gap: 23px;
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .work-img-card {
+            height: 520px;
+            width: 520px;
+        }
+        /* work */
+        /* strategy */
+        .strategy {
+            padding: 20px;
+        }
+        .sleft-img {
+            width: 480px;
+            height: 473px;
+        }
+        /* strategy */
+        /* service */
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 30px;
+        }
+        .service h2 {
+            font-size: 40px;
+        }
+        /* service*/
+        /* about Us */
+        .aboutUs {
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .about-left-cards {
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .aboutUs-right {
+            width: 520px;
+            height: 502px;
+            margin: 0px;
+        }
+        .about-left-heading h2 {
+            font-size: 40px;
+        }
+        /* about Us */
+        /* team */
+        .team h2 {
+            font-size: 40px;
+        }
+        .team-cards {
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .tcard-img {
+            width: 260px;
+            height: 260px;
+        }
+        /* team */
+        /* blog */
+        .blog-cards {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 25px;
+        }
+        .bcard-img {
+            width: 500px;
+            height: 500px;
+        }
+        /* blog */
+        /* contact */
+        .contact-forms {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .contact-left {
+            width: 520px;
+        }
+        .lform-name {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 5px;
+        }
+        .contact h2 {
+            font-size: 40px;
+        }
+        .message textarea {
+            width: 424px;
+        }
+        /* contact */
+        /* footer */
+        .footer-cards {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+        .follow-icons {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:482px) {
+        /* product */
+        .product-cards {
+            grid-template-columns: repeat(1, 1fr);
+        }
+        /* product */
+        /* header-top */
+        .header-top-contact {
+            flex-direction: column;
+            gap: 15px;
+        }
+        /* header-top */
+        /* work */
+        .work-img-card {
+            height: 450px;
+            width: 450px;
+        }
+        /* work */
+        /* strategy */
+        .strategy {
+            padding: 20px;
+        }
+        .sleft-img {
+            width: 421px;
+            height: 407px;
+        }
+        /* strategy */
+        /* testimonials */
+        .testimonials-text p {
+            margin-bottom: 30px;
+        }
+        /* testimonials */
+        /* about Us */
+        .aboutUs-right {
+            width: 451px;
+            height: 436px;
+            margin: 0px;
+        }
+        /* about Us */
+        /* team */
+        .tcard-img {
+            width: 225px;
+            height: 225px;
+        }
+        /* team */
+        /* blog */
+        .blog-cards {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 25px;
+        }
+        .bcard-img {
+            width: 420px;
+            height: 420px;
+        }
+        /* blog */
+        /* contact */
+        .contact-left {
+            width: 451px;
+        }
+        .message textarea {
+            width: 355px;
+        }
+        /* contact */
+        /* footer */
+        .footer-cards {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 40px;
+        }
+        .follow-icons {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .footer-features {
+            margin-left: 0px;
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:352px) {
+        /* header-top */
+        .header-top-icons {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        /* header-top */
+        /* work */
+        .work-heading p {
+            font-size: 18px;
+            line-height: 35px;
+        }
+        .work-img-cards {
+            gap: 23px;
+            grid-template-columns: repeat(1, 1fr);
+        }
+        .work-img-card {
+            height: 321px;
+            width: 321px;
+        }
+        /* work */
+        /* strategy */
+        .strategy {
+            padding: 20px;
+        }
+        .sleft-img {
+            width: 291px;
+            height: 281px;
+        }
+        /* strategy */
+        /* about Us */
+        .aboutUs-right {
+            width: 321px;
+            height: 310px;
+            margin: 0px;
+        }
+        /* about Us */
+        /* team */
+        .tcard-img {
+            width: 160px;
+            height: 160px;
+        }
+        /* team */
+        /* blog */
+        .bcard-img {
+            width: 312px;
+            height: 312px;
+        }
+        /* blog */
+        /* contact */
+        .contact-left {
+            width: 321px;
+        }
+        .message textarea {
+            width: 255px;
+        }
+         ::placeholder {
+            font-size: 17px;
+        }
+        /* contact */
+        /* footer */
+        .btn-3 {
+            right: 65px;
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:320px) {
+        /* work */
+        .work-img-card {
+            height: 300px;
+            width: 300px;
+        }
+        /* work */
+        /* strategy */
+        .strategy {
+            padding: 20px;
+        }
+        .sleft-img {
+            width: 260px;
+            height: 251px;
+        }
+        /* strategy */
+        /* about Us */
+        .aboutUs-right {
+            width: 290px;
+            height: 280px;
+            margin: 0px;
+        }
+        /* about Us */
+        .tcard-img {
+            width: 145px;
+            height: 145px;
+        }
+        /* team */
+        /* blog */
+        .bcard-img {
+            width: 280px;
+            height: 280px;
+        }
+        /* blog */
+        /* contact */
+        .contact-left {
+            width: 290px;
+        }
+        .message textarea {
+            width: 194px;
+        }
+        .btn-2 {
+            font-size: 14px;
+            padding: 10px 20px;
+        }
+        /* contact */
+        /* footer */
+        .btn-3 {
+            right: 60px;
+        }
+        /* footer */
+    }
+    
+    @media only screen and (max-width:280px) {
+        /* header-top */
+        .top-contact-card {
+            font-size: 12px;
+        }
+        /* header-top */
+        /* work */
+        .work-img-card {
+            height: 265px;
+            width: 265px;
+        }
+        /* work */
+        /* strategy */
+        .strategy {
+            padding: 20px;
+        }
+        .sleft-img {
+            width: 220px;
+            height: 212px;
+        }
+        /* strategy */
+        /* service */
+        .service h2 {
+            font-size: 35px;
+            margin-bottom: 35px;
+        }
+        /* service */
+        /* about Us */
+        .aboutUs-right {
+            width: 250px;
+            height: 241px;
+            margin: 0px;
+        }
+        /* about Us */
+        .tcard-img {
+            width: 120px;
+            height: 120px;
+        }
+        /* team */
+        /* blog */
+        .bcard-img {
+            width: 230px;
+            height: 230px;
+        }
+        /* blog */
+        /* contact */
+        .contact-left {
+            width: 250px;
+        }
+        .contact-left h3 {
+            font-size: 18px;
+        }
+        .message textarea {
+            width: 154px;
+        }
+        /* contact */
+        /* footer */
+        .btn-3 {
+            right: 53px;
+        }
+        /* footer */
+    }
